@@ -1,1 +1,4 @@
-/storage/emulated/0/Вайбкодинг/app/src/main/res/values/strings.xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Нужна только для того, чтобы узнать, где на экране находятся иконки и кнопки, и положить на них сугробы. Текст и личные данные не читаются, не сохраняются и никуда не отправляются.</string>
+</resources>
